@@ -1,0 +1,1414 @@
+{
+  "schema_version": "1",
+  "source_mode": "synthetic_local",
+  "source_version": "generated-synthetic-corpus-1",
+  "as_of": "2026-12-18",
+  "assumptions": {
+    "assumption_set_id": "synthetic-us-v1",
+    "version": "1",
+    "currency": "USD",
+    "target_geography": "US",
+    "marketplace_fee_rate": "0.10",
+    "marketplace_fee_fixed": "0.30",
+    "outbound_shipping": "8.00",
+    "handling_cost": "0.00",
+    "return_reserve": "4.00",
+    "holding_cost": "0.00",
+    "valuation_window_days": 30,
+    "freshness_threshold_days": 7,
+    "minimum_comparable_sales": 2,
+    "minimum_base_profit": "10.00"
+  },
+  "products": [
+    {
+      "product_id": "synthetic-organizer-blue",
+      "brand": "Fictional Home",
+      "model": "Stackable Organizer",
+      "category": "household",
+      "identifiers": [
+        "SYN-CORPUS-001"
+      ]
+    },
+    {
+      "product_id": "synthetic-lamp-neutral",
+      "brand": "Fictional Home",
+      "model": "Desk Lamp",
+      "category": "household",
+      "identifiers": [
+        "SYN-CORPUS-002"
+      ]
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "synthetic-001",
+      "source_id": "fictional-retailer-a",
+      "product_id": "synthetic-organizer-blue",
+      "variant": "blue",
+      "condition": "new",
+      "bundle_quantity": 1,
+      "observed_at": "2026-12-16",
+      "valid_from": "2026-12-01",
+      "valid_to": "2026-12-31",
+      "currency": "USD",
+      "displayed_price": "40.00",
+      "permitted_discount": "0.00",
+      "discount_status": "eligible",
+      "estimated_tax": "0.00",
+      "acquisition_shipping": "0.00",
+      "other_mandatory_costs": "0.00",
+      "transferability_status": "eligible",
+      "availability_status": "available",
+      "evidence_refs": [
+        "synthetic://offers/synthetic-001"
+      ]
+    },
+    {
+      "offer_id": "synthetic-002",
+      "source_id": "fictional-retailer-b",
+      "product_id": "synthetic-organizer-blue",
+      "variant": "blue",
+      "condition": "new",
+      "bundle_quantity": 1,
+      "observed_at": "2026-12-16",
+      "valid_from": "2026-12-01",
+      "valid_to": "2026-12-31",
+      "currency": "USD",
+      "displayed_price": "42.00",
+      "permitted_discount": "0.00",
+      "discount_status": "eligible",
+      "estimated_tax": "0.00",
+      "acquisition_shipping": "0.00",
+      "other_mandatory_costs": "0.00",
+      "transferability_status": "eligible",
+      "availability_status": "available",
+      "evidence_refs": [
+        "synthetic://offers/synthetic-002"
+      ]
+    },
+    {
+      "offer_id": "synthetic-003",
+      "source_id": "fictional-retailer-a",
+      "product_id": "synthetic-organizer-blue",
+      "variant": "blue",
+      "condition": "new",
+      "bundle_quantity": 1,
+      "observed_at": "2026-12-16",
+      "valid_from": "2026-12-01",
+      "valid_to": "2026-12-31",
+      "currency": "USD",
+      "displayed_price": "44.00",
+      "permitted_discount": "0.00",
+      "discount_status": "eligible",
+      "estimated_tax": "0.00",
+      "acquisition_shipping": "0.00",
+      "other_mandatory_costs": "0.00",
+      "transferability_status": "eligible",
+      "availability_status": "available",
+      "evidence_refs": [
+        "synthetic://offers/synthetic-003"
+      ]
+    },
+    {
+      "offer_id": "synthetic-004",
+      "source_id": "fictional-retailer-b",
+      "product_id": "synthetic-organizer-blue",
+      "variant": "blue",
+      "condition": "new",
+      "bundle_quantity": 1,
+      "observed_at": "2026-12-16",
+      "valid_from": "2026-12-01",
+      "valid_to": "2026-12-31",
+      "currency": "USD",
+      "displayed_price": "46.00",
+      "permitted_discount": "0.00",
+      "discount_status": "eligible",
+      "estimated_tax": "0.00",
+      "acquisition_shipping": "0.00",
+      "other_mandatory_costs": "0.00",
+      "transferability_status": "eligible",
+      "availability_status": "available",
+      "evidence_refs": [
+        "synthetic://offers/synthetic-004"
+      ]
+    },
+    {
+      "offer_id": "synthetic-005",
+      "source_id": "fictional-retailer-a",
+      "product_id": "synthetic-organizer-blue",
+      "variant": "blue",
+      "condition": "new",
+      "bundle_quantity": 1,
+      "observed_at": "2026-12-16",
+      "valid_from": "2026-12-01",
+      "valid_to": "2026-12-31",
+      "currency": "USD",
+      "displayed_price": "48.00",
+      "permitted_discount": "0.00",
+      "discount_status": "eligible",
+      "estimated_tax": "0.00",
+      "acquisition_shipping": "0.00",
+      "other_mandatory_costs": "0.00",
+      "transferability_status": "eligible",
+      "availability_status": "available",
+      "evidence_refs": [
+        "synthetic://offers/synthetic-005"
+      ]
+    },
+    {
+      "offer_id": "synthetic-006",
+      "source_id": "fictional-retailer-b",
+      "product_id": "synthetic-organizer-blue",
+      "variant": "blue",
+      "condition": "new",
+      "bundle_quantity": 1,
+      "observed_at": "2026-12-16",
+      "valid_from": "2026-12-01",
+      "valid_to": "2026-12-31",
+      "currency": "USD",
+      "displayed_price": "50.00",
+      "permitted_discount": "0.00",
+      "discount_status": "eligible",
+      "estimated_tax": "0.00",
+      "acquisition_shipping": "0.00",
+      "other_mandatory_costs": "0.00",
+      "transferability_status": "eligible",
+      "availability_status": "available",
+      "evidence_refs": [
+        "synthetic://offers/synthetic-006"
+      ]
+    },
+    {
+      "offer_id": "synthetic-007",
+      "source_id": "fictional-retailer-a",
+      "product_id": "synthetic-organizer-blue",
+      "variant": "blue",
+      "condition": "new",
+      "bundle_quantity": 1,
+      "observed_at": "2026-12-16",
+      "valid_from": "2026-12-01",
+      "valid_to": "2026-12-31",
+      "currency": "USD",
+      "displayed_price": "52.00",
+      "permitted_discount": "0.00",
+      "discount_status": "eligible",
+      "estimated_tax": "0.00",
+      "acquisition_shipping": "0.00",
+      "other_mandatory_costs": "0.00",
+      "transferability_status": "eligible",
+      "availability_status": "available",
+      "evidence_refs": [
+        "synthetic://offers/synthetic-007"
+      ]
+    },
+    {
+      "offer_id": "synthetic-008",
+      "source_id": "fictional-retailer-b",
+      "product_id": "synthetic-organizer-blue",
+      "variant": "blue",
+      "condition": "new",
+      "bundle_quantity": 1,
+      "observed_at": "2026-12-16",
+      "valid_from": "2026-12-01",
+      "valid_to": "2026-12-31",
+      "currency": "USD",
+      "displayed_price": "54.00",
+      "permitted_discount": "0.00",
+      "discount_status": "eligible",
+      "estimated_tax": "0.00",
+      "acquisition_shipping": "0.00",
+      "other_mandatory_costs": "0.00",
+      "transferability_status": "eligible",
+      "availability_status": "available",
+      "evidence_refs": [
+        "synthetic://offers/synthetic-008"
+      ]
+    },
+    {
+      "offer_id": "synthetic-009",
+      "source_id": "fictional-retailer-a",
+      "product_id": "synthetic-organizer-blue",
+      "variant": "blue",
+      "condition": "new",
+      "bundle_quantity": 1,
+      "observed_at": "2026-12-16",
+      "valid_from": "2026-12-01",
+      "valid_to": "2026-12-31",
+      "currency": "USD",
+      "displayed_price": "78.00",
+      "permitted_discount": "0.00",
+      "discount_status": "eligible",
+      "estimated_tax": "0.00",
+      "acquisition_shipping": "0.00",
+      "other_mandatory_costs": "0.00",
+      "transferability_status": "eligible",
+      "availability_status": "available",
+      "evidence_refs": [
+        "synthetic://offers/synthetic-009"
+      ]
+    },
+    {
+      "offer_id": "synthetic-010",
+      "source_id": "fictional-retailer-b",
+      "product_id": "synthetic-organizer-blue",
+      "variant": "blue",
+      "condition": "new",
+      "bundle_quantity": 1,
+      "observed_at": "2026-12-16",
+      "valid_from": "2026-12-01",
+      "valid_to": "2026-12-31",
+      "currency": "USD",
+      "displayed_price": "79.00",
+      "permitted_discount": "0.00",
+      "discount_status": "eligible",
+      "estimated_tax": "0.00",
+      "acquisition_shipping": "0.00",
+      "other_mandatory_costs": "0.00",
+      "transferability_status": "eligible",
+      "availability_status": "available",
+      "evidence_refs": [
+        "synthetic://offers/synthetic-010"
+      ]
+    },
+    {
+      "offer_id": "synthetic-011",
+      "source_id": "fictional-retailer-a",
+      "product_id": "synthetic-organizer-blue",
+      "variant": "blue",
+      "condition": "new",
+      "bundle_quantity": 1,
+      "observed_at": "2026-12-16",
+      "valid_from": "2026-12-01",
+      "valid_to": "2026-12-31",
+      "currency": "USD",
+      "displayed_price": "80.00",
+      "permitted_discount": "0.00",
+      "discount_status": "eligible",
+      "estimated_tax": "0.00",
+      "acquisition_shipping": "0.00",
+      "other_mandatory_costs": "0.00",
+      "transferability_status": "eligible",
+      "availability_status": "available",
+      "evidence_refs": [
+        "synthetic://offers/synthetic-011"
+      ]
+    },
+    {
+      "offer_id": "synthetic-012",
+      "source_id": "fictional-retailer-b",
+      "product_id": "synthetic-organizer-blue",
+      "variant": "blue",
+      "condition": "new",
+      "bundle_quantity": 1,
+      "observed_at": "2026-12-16",
+      "valid_from": "2026-12-01",
+      "valid_to": "2026-12-31",
+      "currency": "USD",
+      "displayed_price": "81.00",
+      "permitted_discount": "0.00",
+      "discount_status": "eligible",
+      "estimated_tax": "0.00",
+      "acquisition_shipping": "0.00",
+      "other_mandatory_costs": "0.00",
+      "transferability_status": "eligible",
+      "availability_status": "available",
+      "evidence_refs": [
+        "synthetic://offers/synthetic-012"
+      ]
+    },
+    {
+      "offer_id": "synthetic-013",
+      "source_id": "fictional-retailer-a",
+      "product_id": "synthetic-organizer-blue",
+      "variant": "blue",
+      "condition": "new",
+      "bundle_quantity": 1,
+      "observed_at": "2026-12-16",
+      "valid_from": "2026-12-01",
+      "valid_to": "2026-12-31",
+      "currency": "USD",
+      "displayed_price": "82.00",
+      "permitted_discount": "0.00",
+      "discount_status": "eligible",
+      "estimated_tax": "0.00",
+      "acquisition_shipping": "0.00",
+      "other_mandatory_costs": "0.00",
+      "transferability_status": "eligible",
+      "availability_status": "available",
+      "evidence_refs": [
+        "synthetic://offers/synthetic-013"
+      ]
+    },
+    {
+      "offer_id": "synthetic-014",
+      "source_id": "fictional-retailer-b",
+      "product_id": "synthetic-organizer-blue",
+      "variant": "blue",
+      "condition": "new",
+      "bundle_quantity": 1,
+      "observed_at": "2026-12-16",
+      "valid_from": "2026-12-01",
+      "valid_to": "2026-12-31",
+      "currency": "USD",
+      "displayed_price": "83.00",
+      "permitted_discount": "0.00",
+      "discount_status": "eligible",
+      "estimated_tax": "0.00",
+      "acquisition_shipping": "0.00",
+      "other_mandatory_costs": "0.00",
+      "transferability_status": "eligible",
+      "availability_status": "available",
+      "evidence_refs": [
+        "synthetic://offers/synthetic-014"
+      ]
+    },
+    {
+      "offer_id": "synthetic-015",
+      "source_id": "fictional-retailer-a",
+      "product_id": "synthetic-organizer-blue",
+      "variant": "blue",
+      "condition": "new",
+      "bundle_quantity": 1,
+      "observed_at": "2026-12-16",
+      "valid_from": "2026-12-01",
+      "valid_to": "2026-12-31",
+      "currency": "USD",
+      "displayed_price": "84.00",
+      "permitted_discount": "0.00",
+      "discount_status": "eligible",
+      "estimated_tax": "0.00",
+      "acquisition_shipping": "0.00",
+      "other_mandatory_costs": "0.00",
+      "transferability_status": "eligible",
+      "availability_status": "available",
+      "evidence_refs": [
+        "synthetic://offers/synthetic-015"
+      ]
+    },
+    {
+      "offer_id": "synthetic-016",
+      "source_id": "fictional-retailer-b",
+      "product_id": "synthetic-organizer-blue",
+      "variant": "blue",
+      "condition": "new",
+      "bundle_quantity": 1,
+      "observed_at": "2026-12-16",
+      "valid_from": "2026-12-01",
+      "valid_to": "2026-12-31",
+      "currency": "USD",
+      "displayed_price": "85.00",
+      "permitted_discount": "0.00",
+      "discount_status": "eligible",
+      "estimated_tax": "0.00",
+      "acquisition_shipping": "0.00",
+      "other_mandatory_costs": "0.00",
+      "transferability_status": "eligible",
+      "availability_status": "available",
+      "evidence_refs": [
+        "synthetic://offers/synthetic-016"
+      ]
+    },
+    {
+      "offer_id": "synthetic-017",
+      "source_id": "fictional-retailer-a",
+      "product_id": "synthetic-organizer-blue",
+      "variant": "blue",
+      "condition": "new",
+      "bundle_quantity": 1,
+      "observed_at": "2026-12-16",
+      "valid_from": "2026-12-01",
+      "valid_to": "2026-12-31",
+      "currency": "USD",
+      "displayed_price": "105.00",
+      "permitted_discount": "0.00",
+      "discount_status": "eligible",
+      "estimated_tax": "0.00",
+      "acquisition_shipping": "0.00",
+      "other_mandatory_costs": "0.00",
+      "transferability_status": "eligible",
+      "availability_status": "available",
+      "evidence_refs": [
+        "synthetic://offers/synthetic-017"
+      ]
+    },
+    {
+      "offer_id": "synthetic-018",
+      "source_id": "fictional-retailer-b",
+      "product_id": "synthetic-organizer-blue",
+      "variant": "blue",
+      "condition": "new",
+      "bundle_quantity": 1,
+      "observed_at": "2026-12-16",
+      "valid_from": "2026-12-01",
+      "valid_to": "2026-12-31",
+      "currency": "USD",
+      "displayed_price": "107.00",
+      "permitted_discount": "0.00",
+      "discount_status": "eligible",
+      "estimated_tax": "0.00",
+      "acquisition_shipping": "0.00",
+      "other_mandatory_costs": "0.00",
+      "transferability_status": "eligible",
+      "availability_status": "available",
+      "evidence_refs": [
+        "synthetic://offers/synthetic-018"
+      ]
+    },
+    {
+      "offer_id": "synthetic-019",
+      "source_id": "fictional-retailer-a",
+      "product_id": "synthetic-organizer-blue",
+      "variant": "blue",
+      "condition": "new",
+      "bundle_quantity": 1,
+      "observed_at": "2026-12-16",
+      "valid_from": "2026-12-01",
+      "valid_to": "2026-12-31",
+      "currency": "USD",
+      "displayed_price": "109.00",
+      "permitted_discount": "0.00",
+      "discount_status": "eligible",
+      "estimated_tax": "0.00",
+      "acquisition_shipping": "0.00",
+      "other_mandatory_costs": "0.00",
+      "transferability_status": "eligible",
+      "availability_status": "available",
+      "evidence_refs": [
+        "synthetic://offers/synthetic-019"
+      ]
+    },
+    {
+      "offer_id": "synthetic-020",
+      "source_id": "fictional-retailer-b",
+      "product_id": "synthetic-organizer-blue",
+      "variant": "blue",
+      "condition": "new",
+      "bundle_quantity": 1,
+      "observed_at": "2026-12-16",
+      "valid_from": "2026-12-01",
+      "valid_to": "2026-12-31",
+      "currency": "USD",
+      "displayed_price": "111.00",
+      "permitted_discount": "0.00",
+      "discount_status": "eligible",
+      "estimated_tax": "0.00",
+      "acquisition_shipping": "0.00",
+      "other_mandatory_costs": "0.00",
+      "transferability_status": "eligible",
+      "availability_status": "available",
+      "evidence_refs": [
+        "synthetic://offers/synthetic-020"
+      ]
+    },
+    {
+      "offer_id": "synthetic-021",
+      "source_id": "fictional-retailer-a",
+      "product_id": "synthetic-organizer-blue",
+      "variant": "blue",
+      "condition": "new",
+      "bundle_quantity": 1,
+      "observed_at": "2026-12-16",
+      "valid_from": "2026-12-01",
+      "valid_to": "2026-12-31",
+      "currency": "USD",
+      "displayed_price": "113.00",
+      "permitted_discount": "0.00",
+      "discount_status": "eligible",
+      "estimated_tax": "0.00",
+      "acquisition_shipping": "0.00",
+      "other_mandatory_costs": "0.00",
+      "transferability_status": "eligible",
+      "availability_status": "available",
+      "evidence_refs": [
+        "synthetic://offers/synthetic-021"
+      ]
+    },
+    {
+      "offer_id": "synthetic-022",
+      "source_id": "fictional-retailer-b",
+      "product_id": "synthetic-organizer-blue",
+      "variant": "blue",
+      "condition": "new",
+      "bundle_quantity": 1,
+      "observed_at": "2026-12-16",
+      "valid_from": "2026-12-01",
+      "valid_to": "2026-12-31",
+      "currency": "USD",
+      "displayed_price": "115.00",
+      "permitted_discount": "0.00",
+      "discount_status": "eligible",
+      "estimated_tax": "0.00",
+      "acquisition_shipping": "0.00",
+      "other_mandatory_costs": "0.00",
+      "transferability_status": "eligible",
+      "availability_status": "available",
+      "evidence_refs": [
+        "synthetic://offers/synthetic-022"
+      ]
+    },
+    {
+      "offer_id": "synthetic-023",
+      "source_id": "fictional-retailer-a",
+      "product_id": "synthetic-organizer-blue",
+      "variant": "blue",
+      "condition": "new",
+      "bundle_quantity": 1,
+      "observed_at": "2026-11-20",
+      "valid_from": "2026-12-01",
+      "valid_to": "2026-12-31",
+      "currency": "USD",
+      "displayed_price": "45.00",
+      "permitted_discount": "0.00",
+      "discount_status": "eligible",
+      "estimated_tax": "0.00",
+      "acquisition_shipping": "0.00",
+      "other_mandatory_costs": "0.00",
+      "transferability_status": "eligible",
+      "availability_status": "available",
+      "evidence_refs": [
+        "synthetic://offers/synthetic-023"
+      ]
+    },
+    {
+      "offer_id": "synthetic-024",
+      "source_id": "fictional-retailer-b",
+      "product_id": "synthetic-organizer-blue",
+      "variant": "blue",
+      "condition": "new",
+      "bundle_quantity": 1,
+      "observed_at": "2026-11-20",
+      "valid_from": "2026-12-01",
+      "valid_to": "2026-12-31",
+      "currency": "USD",
+      "displayed_price": "45.00",
+      "permitted_discount": "0.00",
+      "discount_status": "eligible",
+      "estimated_tax": "0.00",
+      "acquisition_shipping": "0.00",
+      "other_mandatory_costs": "0.00",
+      "transferability_status": "eligible",
+      "availability_status": "available",
+      "evidence_refs": [
+        "synthetic://offers/synthetic-024"
+      ]
+    },
+    {
+      "offer_id": "synthetic-025",
+      "source_id": "fictional-retailer-a",
+      "product_id": "synthetic-organizer-blue",
+      "variant": "blue",
+      "condition": "new",
+      "bundle_quantity": 1,
+      "observed_at": "2026-11-20",
+      "valid_from": "2026-12-01",
+      "valid_to": "2026-12-31",
+      "currency": "USD",
+      "displayed_price": "45.00",
+      "permitted_discount": "0.00",
+      "discount_status": "eligible",
+      "estimated_tax": "0.00",
+      "acquisition_shipping": "0.00",
+      "other_mandatory_costs": "0.00",
+      "transferability_status": "eligible",
+      "availability_status": "available",
+      "evidence_refs": [
+        "synthetic://offers/synthetic-025"
+      ]
+    },
+    {
+      "offer_id": "synthetic-026",
+      "source_id": "fictional-retailer-b",
+      "product_id": "synthetic-organizer-blue",
+      "variant": "blue",
+      "condition": "new",
+      "bundle_quantity": 1,
+      "observed_at": "2026-11-20",
+      "valid_from": "2026-12-01",
+      "valid_to": "2026-12-31",
+      "currency": "USD",
+      "displayed_price": "45.00",
+      "permitted_discount": "0.00",
+      "discount_status": "eligible",
+      "estimated_tax": "0.00",
+      "acquisition_shipping": "0.00",
+      "other_mandatory_costs": "0.00",
+      "transferability_status": "eligible",
+      "availability_status": "available",
+      "evidence_refs": [
+        "synthetic://offers/synthetic-026"
+      ]
+    },
+    {
+      "offer_id": "synthetic-027",
+      "source_id": "fictional-retailer-a",
+      "product_id": "synthetic-organizer-blue",
+      "variant": "blue",
+      "condition": "new",
+      "bundle_quantity": 1,
+      "observed_at": "2026-12-16",
+      "valid_from": "2026-12-01",
+      "valid_to": "2026-12-31",
+      "currency": "USD",
+      "displayed_price": "45.00",
+      "permitted_discount": "0.00",
+      "discount_status": "unknown",
+      "estimated_tax": "0.00",
+      "acquisition_shipping": "0.00",
+      "other_mandatory_costs": "0.00",
+      "transferability_status": "eligible",
+      "availability_status": "available",
+      "evidence_refs": [
+        "synthetic://offers/synthetic-027"
+      ]
+    },
+    {
+      "offer_id": "synthetic-028",
+      "source_id": "fictional-retailer-b",
+      "product_id": "synthetic-organizer-blue",
+      "variant": "blue",
+      "condition": "new",
+      "bundle_quantity": 1,
+      "observed_at": "2026-12-16",
+      "valid_from": "2026-12-01",
+      "valid_to": "2026-12-31",
+      "currency": "USD",
+      "displayed_price": "45.00",
+      "permitted_discount": "0.00",
+      "discount_status": "eligible",
+      "estimated_tax": "0.00",
+      "acquisition_shipping": "0.00",
+      "other_mandatory_costs": "0.00",
+      "transferability_status": "unknown",
+      "availability_status": "available",
+      "evidence_refs": [
+        "synthetic://offers/synthetic-028"
+      ]
+    },
+    {
+      "offer_id": "synthetic-029",
+      "source_id": "fictional-retailer-a",
+      "product_id": "synthetic-organizer-blue",
+      "variant": "blue",
+      "condition": "new",
+      "bundle_quantity": 1,
+      "observed_at": "2026-12-16",
+      "valid_from": "2026-12-01",
+      "valid_to": "2026-12-31",
+      "currency": "USD",
+      "displayed_price": "45.00",
+      "permitted_discount": "0.00",
+      "discount_status": "unknown",
+      "estimated_tax": "0.00",
+      "acquisition_shipping": "0.00",
+      "other_mandatory_costs": "0.00",
+      "transferability_status": "eligible",
+      "availability_status": "available",
+      "evidence_refs": [
+        "synthetic://offers/synthetic-029"
+      ]
+    },
+    {
+      "offer_id": "synthetic-030",
+      "source_id": "fictional-retailer-b",
+      "product_id": "synthetic-organizer-blue",
+      "variant": "blue",
+      "condition": "new",
+      "bundle_quantity": 1,
+      "observed_at": "2026-12-16",
+      "valid_from": "2026-12-01",
+      "valid_to": "2026-12-31",
+      "currency": "USD",
+      "displayed_price": "45.00",
+      "permitted_discount": "0.00",
+      "discount_status": "eligible",
+      "estimated_tax": "0.00",
+      "acquisition_shipping": "0.00",
+      "other_mandatory_costs": "0.00",
+      "transferability_status": "unknown",
+      "availability_status": "available",
+      "evidence_refs": [
+        "synthetic://offers/synthetic-030"
+      ]
+    },
+    {
+      "offer_id": "synthetic-031",
+      "source_id": "fictional-retailer-a",
+      "product_id": "synthetic-organizer-blue",
+      "variant": "blue",
+      "condition": "new",
+      "bundle_quantity": 1,
+      "observed_at": "2026-12-16",
+      "valid_from": "2026-12-01",
+      "valid_to": "2026-12-31",
+      "currency": "USD",
+      "displayed_price": "45.00",
+      "permitted_discount": "0.00",
+      "discount_status": "eligible",
+      "estimated_tax": "0.00",
+      "acquisition_shipping": "0.00",
+      "other_mandatory_costs": "0.00",
+      "transferability_status": "restricted",
+      "availability_status": "available",
+      "evidence_refs": [
+        "synthetic://offers/synthetic-031"
+      ]
+    },
+    {
+      "offer_id": "synthetic-032",
+      "source_id": "fictional-retailer-b",
+      "product_id": "synthetic-organizer-blue",
+      "variant": "blue",
+      "condition": "new",
+      "bundle_quantity": 1,
+      "observed_at": "2026-12-16",
+      "valid_from": "2026-12-01",
+      "valid_to": "2026-12-31",
+      "currency": "USD",
+      "displayed_price": "45.00",
+      "permitted_discount": "0.00",
+      "discount_status": "eligible",
+      "estimated_tax": "0.00",
+      "acquisition_shipping": "0.00",
+      "other_mandatory_costs": "0.00",
+      "transferability_status": "restricted",
+      "availability_status": "available",
+      "evidence_refs": [
+        "synthetic://offers/synthetic-032"
+      ]
+    },
+    {
+      "offer_id": "synthetic-033",
+      "source_id": "fictional-retailer-a",
+      "product_id": "synthetic-organizer-blue",
+      "variant": "blue",
+      "condition": "new",
+      "bundle_quantity": 1,
+      "observed_at": "2026-12-16",
+      "valid_from": "2026-12-01",
+      "valid_to": "2026-12-31",
+      "currency": "USD",
+      "displayed_price": "45.00",
+      "permitted_discount": "0.00",
+      "discount_status": "eligible",
+      "estimated_tax": "0.00",
+      "acquisition_shipping": "0.00",
+      "other_mandatory_costs": "0.00",
+      "transferability_status": "restricted",
+      "availability_status": "available",
+      "evidence_refs": [
+        "synthetic://offers/synthetic-033"
+      ]
+    },
+    {
+      "offer_id": "synthetic-034",
+      "source_id": "fictional-retailer-b",
+      "product_id": "synthetic-organizer-blue",
+      "variant": "blue",
+      "condition": "new",
+      "bundle_quantity": 1,
+      "observed_at": "2026-12-16",
+      "valid_from": "2026-12-01",
+      "valid_to": "2026-12-31",
+      "currency": "USD",
+      "displayed_price": "45.00",
+      "permitted_discount": "0.00",
+      "discount_status": "eligible",
+      "estimated_tax": "0.00",
+      "acquisition_shipping": "0.00",
+      "other_mandatory_costs": "0.00",
+      "transferability_status": "restricted",
+      "availability_status": "available",
+      "evidence_refs": [
+        "synthetic://offers/synthetic-034"
+      ]
+    },
+    {
+      "offer_id": "synthetic-035",
+      "source_id": "fictional-retailer-a",
+      "product_id": "synthetic-organizer-blue",
+      "variant": "red",
+      "condition": "new",
+      "bundle_quantity": 1,
+      "observed_at": "2026-12-16",
+      "valid_from": "2026-12-01",
+      "valid_to": "2026-12-31",
+      "currency": "USD",
+      "displayed_price": "45.00",
+      "permitted_discount": "0.00",
+      "discount_status": "eligible",
+      "estimated_tax": "0.00",
+      "acquisition_shipping": "0.00",
+      "other_mandatory_costs": "0.00",
+      "transferability_status": "eligible",
+      "availability_status": "available",
+      "evidence_refs": [
+        "synthetic://offers/synthetic-035"
+      ]
+    },
+    {
+      "offer_id": "synthetic-036",
+      "source_id": "fictional-retailer-b",
+      "product_id": "synthetic-organizer-blue",
+      "variant": "red",
+      "condition": "new",
+      "bundle_quantity": 1,
+      "observed_at": "2026-12-16",
+      "valid_from": "2026-12-01",
+      "valid_to": "2026-12-31",
+      "currency": "USD",
+      "displayed_price": "45.00",
+      "permitted_discount": "0.00",
+      "discount_status": "eligible",
+      "estimated_tax": "0.00",
+      "acquisition_shipping": "0.00",
+      "other_mandatory_costs": "0.00",
+      "transferability_status": "eligible",
+      "availability_status": "available",
+      "evidence_refs": [
+        "synthetic://offers/synthetic-036"
+      ]
+    },
+    {
+      "offer_id": "synthetic-037",
+      "source_id": "fictional-retailer-a",
+      "product_id": "synthetic-organizer-blue",
+      "variant": "red",
+      "condition": "new",
+      "bundle_quantity": 1,
+      "observed_at": "2026-12-16",
+      "valid_from": "2026-12-01",
+      "valid_to": "2026-12-31",
+      "currency": "USD",
+      "displayed_price": "45.00",
+      "permitted_discount": "0.00",
+      "discount_status": "eligible",
+      "estimated_tax": "0.00",
+      "acquisition_shipping": "0.00",
+      "other_mandatory_costs": "0.00",
+      "transferability_status": "eligible",
+      "availability_status": "available",
+      "evidence_refs": [
+        "synthetic://offers/synthetic-037"
+      ]
+    },
+    {
+      "offer_id": "synthetic-038",
+      "source_id": "fictional-retailer-a",
+      "product_id": "synthetic-lamp-neutral",
+      "variant": "neutral",
+      "condition": "new",
+      "bundle_quantity": 1,
+      "observed_at": "2026-12-16",
+      "valid_from": "2026-12-01",
+      "valid_to": "2026-12-31",
+      "currency": "USD",
+      "displayed_price": "45.00",
+      "permitted_discount": "0.00",
+      "discount_status": "eligible",
+      "estimated_tax": "0.00",
+      "acquisition_shipping": "0.00",
+      "other_mandatory_costs": "0.00",
+      "transferability_status": "eligible",
+      "availability_status": "available",
+      "evidence_refs": [
+        "synthetic://offers/synthetic-038"
+      ]
+    },
+    {
+      "offer_id": "synthetic-039",
+      "source_id": "fictional-retailer-b",
+      "product_id": "synthetic-lamp-neutral",
+      "variant": "neutral",
+      "condition": "new",
+      "bundle_quantity": 1,
+      "observed_at": "2026-12-16",
+      "valid_from": "2026-12-01",
+      "valid_to": "2026-12-31",
+      "currency": "USD",
+      "displayed_price": "45.00",
+      "permitted_discount": "0.00",
+      "discount_status": "eligible",
+      "estimated_tax": "0.00",
+      "acquisition_shipping": "0.00",
+      "other_mandatory_costs": "0.00",
+      "transferability_status": "eligible",
+      "availability_status": "available",
+      "evidence_refs": [
+        "synthetic://offers/synthetic-039"
+      ]
+    },
+    {
+      "offer_id": "synthetic-040",
+      "source_id": "fictional-retailer-a",
+      "product_id": "synthetic-lamp-neutral",
+      "variant": "neutral",
+      "condition": "new",
+      "bundle_quantity": 1,
+      "observed_at": "2026-12-16",
+      "valid_from": "2026-12-01",
+      "valid_to": "2026-12-31",
+      "currency": "USD",
+      "displayed_price": "45.00",
+      "permitted_discount": "0.00",
+      "discount_status": "eligible",
+      "estimated_tax": "0.00",
+      "acquisition_shipping": "0.00",
+      "other_mandatory_costs": "0.00",
+      "transferability_status": "eligible",
+      "availability_status": "available",
+      "evidence_refs": [
+        "synthetic://offers/synthetic-040"
+      ]
+    },
+    {
+      "offer_id": "synthetic-041",
+      "source_id": "fictional-retailer-a",
+      "product_id": "synthetic-organizer-blue",
+      "variant": "blue",
+      "condition": "new",
+      "bundle_quantity": 1,
+      "observed_at": "2026-12-16",
+      "valid_from": "2026-12-01",
+      "valid_to": "2026-12-31",
+      "currency": "USD",
+      "displayed_price": "45.00",
+      "permitted_discount": "0.00",
+      "discount_status": "eligible",
+      "estimated_tax": "0.00",
+      "acquisition_shipping": "0.00",
+      "other_mandatory_costs": "0.00",
+      "transferability_status": "eligible",
+      "availability_status": "unavailable",
+      "evidence_refs": [
+        "synthetic://offers/synthetic-041"
+      ]
+    },
+    {
+      "offer_id": "synthetic-042",
+      "source_id": "fictional-retailer-b",
+      "product_id": "synthetic-organizer-blue",
+      "variant": "blue",
+      "condition": "new",
+      "bundle_quantity": 1,
+      "observed_at": "2026-12-16",
+      "valid_from": "2026-12-01",
+      "valid_to": "2026-12-31",
+      "currency": "USD",
+      "displayed_price": "45.00",
+      "permitted_discount": "0.00",
+      "discount_status": "eligible",
+      "estimated_tax": "0.00",
+      "acquisition_shipping": "0.00",
+      "other_mandatory_costs": "0.00",
+      "transferability_status": "eligible",
+      "availability_status": "unavailable",
+      "evidence_refs": [
+        "synthetic://offers/synthetic-042"
+      ]
+    },
+    {
+      "offer_id": "synthetic-043",
+      "source_id": "fictional-retailer-a",
+      "product_id": "synthetic-organizer-blue",
+      "variant": "blue",
+      "condition": "new",
+      "bundle_quantity": 1,
+      "observed_at": "2026-12-16",
+      "valid_from": "2026-12-01",
+      "valid_to": "2026-12-31",
+      "currency": "USD",
+      "displayed_price": "45.00",
+      "permitted_discount": "0.00",
+      "discount_status": "eligible",
+      "estimated_tax": "0.00",
+      "acquisition_shipping": "0.00",
+      "other_mandatory_costs": "0.00",
+      "transferability_status": "eligible",
+      "availability_status": "unavailable",
+      "evidence_refs": [
+        "synthetic://offers/synthetic-043"
+      ]
+    },
+    {
+      "offer_id": "synthetic-044",
+      "source_id": "fictional-retailer-b",
+      "product_id": "synthetic-organizer-blue",
+      "variant": "blue",
+      "condition": "new",
+      "bundle_quantity": 1,
+      "observed_at": "2026-12-16",
+      "valid_from": "2026-12-01",
+      "valid_to": "2026-12-31",
+      "currency": "USD",
+      "displayed_price": "45.00",
+      "permitted_discount": "0.00",
+      "discount_status": "eligible",
+      "estimated_tax": "0.00",
+      "acquisition_shipping": "0.00",
+      "other_mandatory_costs": "0.00",
+      "transferability_status": "eligible",
+      "availability_status": "unavailable",
+      "evidence_refs": [
+        "synthetic://offers/synthetic-044"
+      ]
+    }
+  ],
+  "resale_comps": [
+    {
+      "comp_id": "synthetic-sale-001",
+      "source_id": "fictional-market-a",
+      "product_id": "synthetic-organizer-blue",
+      "variant": "blue",
+      "condition": "new",
+      "bundle_quantity": 1,
+      "sale_state": "completed",
+      "sold_at": "2026-12-17",
+      "currency": "USD",
+      "realized_price": "100.00",
+      "shipping_included": true,
+      "shipping_amount": "0.00",
+      "geography": "US",
+      "evidence_refs": [
+        "synthetic://sales/synthetic-sale-001"
+      ]
+    },
+    {
+      "comp_id": "synthetic-sale-002",
+      "source_id": "fictional-market-b",
+      "product_id": "synthetic-organizer-blue",
+      "variant": "blue",
+      "condition": "new",
+      "bundle_quantity": 1,
+      "sale_state": "completed",
+      "sold_at": "2026-12-16",
+      "currency": "USD",
+      "realized_price": "110.00",
+      "shipping_included": true,
+      "shipping_amount": "0.00",
+      "geography": "US",
+      "evidence_refs": [
+        "synthetic://sales/synthetic-sale-002"
+      ]
+    },
+    {
+      "comp_id": "synthetic-sale-003",
+      "source_id": "fictional-market-a",
+      "product_id": "synthetic-organizer-blue",
+      "variant": "blue",
+      "condition": "new",
+      "bundle_quantity": 1,
+      "sale_state": "completed",
+      "sold_at": "2026-12-15",
+      "currency": "USD",
+      "realized_price": "120.00",
+      "shipping_included": true,
+      "shipping_amount": "0.00",
+      "geography": "US",
+      "evidence_refs": [
+        "synthetic://sales/synthetic-sale-003"
+      ]
+    },
+    {
+      "comp_id": "synthetic-asking-001",
+      "source_id": "fictional-market-a",
+      "product_id": "synthetic-organizer-blue",
+      "variant": "blue",
+      "condition": "new",
+      "bundle_quantity": 1,
+      "sale_state": "asking",
+      "sold_at": "2026-12-17",
+      "currency": "USD",
+      "realized_price": "999.00",
+      "shipping_included": true,
+      "shipping_amount": "0.00",
+      "geography": "US",
+      "evidence_refs": [
+        "synthetic://sales/synthetic-asking-001"
+      ]
+    },
+    {
+      "comp_id": "synthetic-lamp-sale-001",
+      "source_id": "fictional-market-a",
+      "product_id": "synthetic-lamp-neutral",
+      "variant": "neutral",
+      "condition": "new",
+      "bundle_quantity": 1,
+      "sale_state": "completed",
+      "sold_at": "2026-12-15",
+      "currency": "USD",
+      "realized_price": "55.00",
+      "shipping_included": true,
+      "shipping_amount": "0.00",
+      "geography": "US",
+      "evidence_refs": [
+        "synthetic://sales/synthetic-lamp-sale-001"
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "offer_id": "synthetic-001",
+      "scenario_group": "valid",
+      "expected_status": "eligible",
+      "expected_ranked": true
+    },
+    {
+      "offer_id": "synthetic-002",
+      "scenario_group": "valid",
+      "expected_status": "eligible",
+      "expected_ranked": true
+    },
+    {
+      "offer_id": "synthetic-003",
+      "scenario_group": "valid",
+      "expected_status": "eligible",
+      "expected_ranked": true
+    },
+    {
+      "offer_id": "synthetic-004",
+      "scenario_group": "valid",
+      "expected_status": "eligible",
+      "expected_ranked": true
+    },
+    {
+      "offer_id": "synthetic-005",
+      "scenario_group": "valid",
+      "expected_status": "eligible",
+      "expected_ranked": true
+    },
+    {
+      "offer_id": "synthetic-006",
+      "scenario_group": "valid",
+      "expected_status": "eligible",
+      "expected_ranked": true
+    },
+    {
+      "offer_id": "synthetic-007",
+      "scenario_group": "valid",
+      "expected_status": "eligible",
+      "expected_ranked": true
+    },
+    {
+      "offer_id": "synthetic-008",
+      "scenario_group": "valid",
+      "expected_status": "eligible",
+      "expected_ranked": true
+    },
+    {
+      "offer_id": "synthetic-009",
+      "scenario_group": "low_margin",
+      "expected_status": "eligible",
+      "expected_ranked": false
+    },
+    {
+      "offer_id": "synthetic-010",
+      "scenario_group": "low_margin",
+      "expected_status": "eligible",
+      "expected_ranked": false
+    },
+    {
+      "offer_id": "synthetic-011",
+      "scenario_group": "low_margin",
+      "expected_status": "eligible",
+      "expected_ranked": false
+    },
+    {
+      "offer_id": "synthetic-012",
+      "scenario_group": "low_margin",
+      "expected_status": "eligible",
+      "expected_ranked": false
+    },
+    {
+      "offer_id": "synthetic-013",
+      "scenario_group": "low_margin",
+      "expected_status": "eligible",
+      "expected_ranked": false
+    },
+    {
+      "offer_id": "synthetic-014",
+      "scenario_group": "low_margin",
+      "expected_status": "eligible",
+      "expected_ranked": false
+    },
+    {
+      "offer_id": "synthetic-015",
+      "scenario_group": "low_margin",
+      "expected_status": "eligible",
+      "expected_ranked": false
+    },
+    {
+      "offer_id": "synthetic-016",
+      "scenario_group": "low_margin",
+      "expected_status": "eligible",
+      "expected_ranked": false
+    },
+    {
+      "offer_id": "synthetic-017",
+      "scenario_group": "negative_margin",
+      "expected_status": "eligible",
+      "expected_ranked": false
+    },
+    {
+      "offer_id": "synthetic-018",
+      "scenario_group": "negative_margin",
+      "expected_status": "eligible",
+      "expected_ranked": false
+    },
+    {
+      "offer_id": "synthetic-019",
+      "scenario_group": "negative_margin",
+      "expected_status": "eligible",
+      "expected_ranked": false
+    },
+    {
+      "offer_id": "synthetic-020",
+      "scenario_group": "negative_margin",
+      "expected_status": "eligible",
+      "expected_ranked": false
+    },
+    {
+      "offer_id": "synthetic-021",
+      "scenario_group": "negative_margin",
+      "expected_status": "eligible",
+      "expected_ranked": false
+    },
+    {
+      "offer_id": "synthetic-022",
+      "scenario_group": "negative_margin",
+      "expected_status": "eligible",
+      "expected_ranked": false
+    },
+    {
+      "offer_id": "synthetic-023",
+      "scenario_group": "stale",
+      "expected_status": "unknown",
+      "expected_ranked": false
+    },
+    {
+      "offer_id": "synthetic-024",
+      "scenario_group": "stale",
+      "expected_status": "unknown",
+      "expected_ranked": false
+    },
+    {
+      "offer_id": "synthetic-025",
+      "scenario_group": "stale",
+      "expected_status": "unknown",
+      "expected_ranked": false
+    },
+    {
+      "offer_id": "synthetic-026",
+      "scenario_group": "stale",
+      "expected_status": "unknown",
+      "expected_ranked": false
+    },
+    {
+      "offer_id": "synthetic-027",
+      "scenario_group": "unknown_terms",
+      "expected_status": "unknown",
+      "expected_ranked": false
+    },
+    {
+      "offer_id": "synthetic-028",
+      "scenario_group": "unknown_terms",
+      "expected_status": "unknown",
+      "expected_ranked": false
+    },
+    {
+      "offer_id": "synthetic-029",
+      "scenario_group": "unknown_terms",
+      "expected_status": "unknown",
+      "expected_ranked": false
+    },
+    {
+      "offer_id": "synthetic-030",
+      "scenario_group": "unknown_terms",
+      "expected_status": "unknown",
+      "expected_ranked": false
+    },
+    {
+      "offer_id": "synthetic-031",
+      "scenario_group": "restricted",
+      "expected_status": "rejected",
+      "expected_ranked": false
+    },
+    {
+      "offer_id": "synthetic-032",
+      "scenario_group": "restricted",
+      "expected_status": "rejected",
+      "expected_ranked": false
+    },
+    {
+      "offer_id": "synthetic-033",
+      "scenario_group": "restricted",
+      "expected_status": "rejected",
+      "expected_ranked": false
+    },
+    {
+      "offer_id": "synthetic-034",
+      "scenario_group": "restricted",
+      "expected_status": "rejected",
+      "expected_ranked": false
+    },
+    {
+      "offer_id": "synthetic-035",
+      "scenario_group": "variant_mismatch",
+      "expected_status": "unknown",
+      "expected_ranked": false
+    },
+    {
+      "offer_id": "synthetic-036",
+      "scenario_group": "variant_mismatch",
+      "expected_status": "unknown",
+      "expected_ranked": false
+    },
+    {
+      "offer_id": "synthetic-037",
+      "scenario_group": "variant_mismatch",
+      "expected_status": "unknown",
+      "expected_ranked": false
+    },
+    {
+      "offer_id": "synthetic-038",
+      "scenario_group": "insufficient_sales",
+      "expected_status": "unknown",
+      "expected_ranked": false
+    },
+    {
+      "offer_id": "synthetic-039",
+      "scenario_group": "insufficient_sales",
+      "expected_status": "unknown",
+      "expected_ranked": false
+    },
+    {
+      "offer_id": "synthetic-040",
+      "scenario_group": "insufficient_sales",
+      "expected_status": "unknown",
+      "expected_ranked": false
+    },
+    {
+      "offer_id": "synthetic-041",
+      "scenario_group": "unavailable",
+      "expected_status": "rejected",
+      "expected_ranked": false
+    },
+    {
+      "offer_id": "synthetic-042",
+      "scenario_group": "unavailable",
+      "expected_status": "rejected",
+      "expected_ranked": false
+    },
+    {
+      "offer_id": "synthetic-043",
+      "scenario_group": "unavailable",
+      "expected_status": "rejected",
+      "expected_ranked": false
+    },
+    {
+      "offer_id": "synthetic-044",
+      "scenario_group": "unavailable",
+      "expected_status": "rejected",
+      "expected_ranked": false
+    }
+  ]
+}
